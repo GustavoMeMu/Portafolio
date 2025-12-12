@@ -27,7 +27,7 @@
     },
     "web": {
       "favicon": "./assets/imagenes/favicon.png",
-      "publicPath": "https://tudominio.com/portafolioGustavo/"
+      "publicPath": "https://noveno.codeseiryu.com.mx/portafolioGustavo/"
     }
   }
 }
