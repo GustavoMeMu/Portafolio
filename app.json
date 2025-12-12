@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Test",
+    "slug": "portafolio-gustavo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/imagenes/icon.png",
+    "splash": {
+      "image": "./assets/imagenes/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0a12"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/imagenes/adaptive-icon.png",
+        "backgroundColor": "#121226"
+      }
+    },
+    "web": {
+      "favicon": "./assets/imagenes/favicon.png",
+      "publicPath": "https://tudominio.com/portafolioGustavo/"
+    }
+  }
+}
